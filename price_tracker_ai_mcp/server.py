@@ -2,8 +2,8 @@
 """
 Price Tracker AI — track product prices, monitor drops, set alerts, and compare across retailers. MEOK AI Labs."""
 import sys, os
-from auth_middleware import check_access
-from persistence import ServerStore
+from .auth_middleware import check_access
+from .persistence import ServerStore
 
 import json
 from datetime import datetime, timezone
